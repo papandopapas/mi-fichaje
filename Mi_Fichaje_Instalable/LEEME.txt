@@ -1,9 +1,0 @@
-MI FICHAJE — INSTALACIÓN EN MÓVIL
-
-1. Publica el contenido de esta carpeta en un servicio de alojamiento web HTTPS (por ejemplo, Netlify Drop: https://app.netlify.com/drop).
-2. Abre la URL pública que te proporcione el servicio en Safari (iPhone) o Chrome (Android).
-3. iPhone: Compartir > Añadir a pantalla de inicio > Añadir (en algunas versiones aparece en el menú de opciones de Safari).
-4. Android: menú de Chrome > Instalar aplicación / Añadir a pantalla de inicio.
-5. Tras la primera carga podrás abrir la app sin conexión; los fichajes quedan guardados en el navegador/dispositivo.
-
-IMPORTANTE: Guarda copias JSON periódicas. Si borras los datos del navegador o cambias de dispositivo, podrías perder registros. Los registros de la versión HTML anterior no se transfieren automáticamente entre orígenes: exporta una copia JSON desde aquella versión e impórtala aquí.
